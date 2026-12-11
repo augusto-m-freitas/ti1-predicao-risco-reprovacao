@@ -1,0 +1,6 @@
+configuracao,preditores,revocacao,f1,auc,revocacao_dp,f1_dp,auc_dp,experimento
+Ordinais como inteiro,43,0.5256,0.4828,0.6742,0.1248,0.0818,0.054,codificação dos ordinais
+Ordinais como indicadores,81,0.4949,0.4664,0.6334,0.0754,0.0558,0.0528,codificação dos ordinais
+Faltas brutas,43,0.5231,0.5135,0.6987,0.0766,0.0617,0.0507,versões do atributo de faltas
+Faltas em log,43,0.5205,0.5129,0.6991,0.0858,0.0726,0.0497,versões do atributo de faltas
+Faltas em faixas,43,0.5154,0.5072,0.6928,0.0962,0.0771,0.0516,versões do atributo de faltas

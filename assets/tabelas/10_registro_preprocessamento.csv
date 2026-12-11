@@ -1,0 +1,9 @@
+Etapa,Técnica aplicada,Resultado
+Valores ausentes,Nenhum tratamento,"Base completa, 0 ausentes"
+Nota final zero,Marcação com indicador,"38 marcados, 0 removidos"
+Outliers em absences,log1p e faixas,"0 removidos, 2 colunas criadas"
+Binários,Mapeamento 0/1,13 atributos
+Nominais,One-hot,4 atributos expandidos
+Ordinais,Mantidos como inteiro,10 atributos
+G1 e G2,Removidos,Vazamento quantificado na Sprint 2
+Normalização,Adiada para o Pipeline,Depende do modelo

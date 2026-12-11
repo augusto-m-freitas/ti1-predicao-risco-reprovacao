@@ -1,0 +1,4 @@
+,acuracia,precisao,revocacao,f1,auc,acuracia_dp,precisao_dp,revocacao_dp,f1_dp,auc_dp
+Linha de base,0.6709,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0
+Regressão Logística,0.6354,0.4525,0.5256,0.4828,0.6742,0.0486,0.0625,0.1248,0.0818,0.054
+Floresta Aleatória,0.6751,0.5095,0.5051,0.506,0.697,0.0413,0.0595,0.0579,0.0532,0.0491

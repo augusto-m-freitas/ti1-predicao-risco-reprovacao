@@ -1,0 +1,7 @@
+base,atributo,q1,q3,limite_superior,acima_do_limite,percentual,maximo
+matematica,absences,0.0,8.0,20.0,15,3.8,75
+matematica,age,16.0,18.0,21.0,1,0.3,22
+matematica,G3,8.0,14.0,23.0,0,0.0,20
+portugues,absences,0.0,6.0,15.0,21,3.2,32
+portugues,age,16.0,18.0,21.0,1,0.2,22
+portugues,G3,10.0,14.0,20.0,0,0.0,19

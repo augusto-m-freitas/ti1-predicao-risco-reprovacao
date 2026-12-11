@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: Por favor, cite o repositório utilizando estes metadados.
+title: Predição de Risco de Reprovação a partir de Hábitos de Estudo e Rotina de Alunos do Ensino Secundário
+authors:
+  - affiliation: PUC Minas
+    family-names: Menezes Freitas
+    given-names: Augusto
+  - affiliation: PUC Minas
+    family-names: Vitelli Leão
+    given-names: Augusto
+  - affiliation: PUC Minas
+    family-names: Dias Martins de Oliveira Diniz
+    given-names: Gabriel
+  - affiliation: PUC Minas
+    family-names: Morais Moreira
+    given-names: Lucca
+  - affiliation: PUC Minas
+    family-names: Cordeiro Ventura
+    given-names: Pedro
+  - affiliation: PUC Minas
+    family-names: de Moura Resende
+    given-names: Pedro Henrique
+  - affiliation: PUC Minas
+    family-names: Ayres Pacheco
+    given-names: Victor
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Barbosa da Fonseca
+    given-names: Gabriel
+keywords:
+  - Ciência de Dados
+  - Aprendizado de Máquina
+  - Mineração de Dados Educacionais
+  - Predição de Desempenho Escolar
+  - Python
+repository-code: https://github.com/augusto-m-freitas/ti1-predicao-risco-reprovacao
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-10
